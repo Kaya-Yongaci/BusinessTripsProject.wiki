@@ -7,19 +7,19 @@ Dokumentation nach der Methode **IPERKA**
 
 ## 🧠 1. Informieren
 
-**Ziel:**  
-Erstellung einer Plattform zur Buchung von Business-Trips (Flug + Hotel + Meetingräume)
+## Wie lautet der Auftrag
+Wir sollen eine Business-Applikation entwickeln indem man Businessreisen planen kann
 
-**Zielgruppe:**  
-- Unternehmen  
-- Geschäftsreisende  
-- HR-Abteilungen
+## Wozu dient das Produkt?
+Zum optimalen planen von Businessleuten
 
-**Anforderungen:**  
-- Schnelle Buchung  
-- Einfache Bedienung  
-- API-Anbindung für Echtzeitdaten  
-- Responsives, professionelles UI
+## Wer soll damit arbeiten?
+- diverse Geschäfte
+- private Geschäftsleute
+- Mitarbeiter
+- Die Buchhaltung/Finanzabteilung eines Geschäfts
+
+
 
 ---
 
@@ -31,14 +31,11 @@ Erstellung einer Plattform zur Buchung von Business-Trips (Flug + Hotel + Meetin
 |-------|------------------------------------|
 | 1     | Marktanalyse, Anforderungsanalyse |
 | 2     | UI-Mockups, API-Recherche         |
-| 3–5   | Entwicklung der Funktionen        |
-| 6     | Testen, Feedback sammeln          |
+| 3   | Entwicklung der Funktionen        |
+| 4     | Testen, Feedback sammeln          |
 | 7     | Abschluss, Dokumentation          |
 
-**Tools:**  
-- Trello (Aufgaben)  
-- Figma (Design)  
-- GitHub (Codeversionierung)
+
 
 ---
 
@@ -86,9 +83,7 @@ Erstellung einer Plattform zur Buchung von Business-Trips (Flug + Hotel + Meetin
 ## ✅ 6. Auswerten
 
 ### Was lief gut:
-- Strukturierter Ablauf dank IPERKA  
-- Reibungslose API-Integration  
-- Gutes Teamfeedback zur UI
+- Wir konnten uns gut absprechen und die Aufgaben aufteilen also wer was macht und wir dinden, dass wir eine gute applikation umsetzten konnten
 
 ### Was kann verbessert werden:
 - Frühzeitigeres Design-System  

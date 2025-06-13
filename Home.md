@@ -26,9 +26,7 @@
 ## 🧪 Tests & Feedback
 
 ### ✅ Durchgeführte Tests:
-- Funktionstests (Login, Buchung, API)
-- Cross-Browser- und Responsive-Checks
-- Usability-Tests im Team
+
 
 ### 🐞 Gefundene & gelöste Probleme:
 - Fehlerhafte Weiterleitung nach Login → behoben  

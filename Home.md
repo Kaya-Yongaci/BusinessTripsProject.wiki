@@ -26,9 +26,9 @@
 ## 🧪 Tests & Feedback
 
 | Test  |Tester| Erfolgreich Ja/Nein? |Erwartetes Resultat|Erhaltenes Resultat|
-|-------|------|----------------------|-------------------|-------------------|
-| 1     | IPERK|                      |                   |                   |
-| 2     | UI-Mo|
+|-------|--------------|--------------|-------------------|-------------------|
+| 1     | Florent Gashi|              |                   |                   |
+| 2     | Kaya Yongaci |              |                   |                   |
 
 
 ### ✅ Durchgeführte Tests:

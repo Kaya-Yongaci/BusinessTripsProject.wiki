@@ -8,17 +8,8 @@
 **Technologiestack:** React, Node.js (Express), MongoDB, Amadeus API
 
 > 📎 Eine strukturierte IPERKA-Dokumentation findest du hier:  
+> 📝 Skizzen und Plannung sind in der IPERKA Doku
 > 👉 [→ Zur IPERKA-Dokumentation](IPERKA_DOKU)
-
----
-
-## 📝 Skizzen
-
-- Nutzer-Login / Registrierung
-- Suche nach Flügen & Hotels über externe APIs
-- Buchung mit automatischer Bestätigung
-- Admin-Dashboard für Reiseverwaltung
-- Responsives UI für Mobile/Desktop
 
 ---
 

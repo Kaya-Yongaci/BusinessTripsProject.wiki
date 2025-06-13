@@ -29,7 +29,7 @@ Zum optimalen planen von Businessleuten
 
 | Woche | Aufgabe                            |
 |-------|------------------------------------|
-| 1     | Marktanalyse, Anforderungsanalyse |
+| 1     | IPERKA |
 | 2     | UI-Mockups, API-Recherche         |
 | 3   | Entwicklung der Funktionen        |
 | 4     | Testen, Feedback sammeln          |
@@ -41,13 +41,15 @@ Zum optimalen planen von Businessleuten
 
 ## 🛠️ 3. Entscheiden
 
-| Bereich     | Entscheidung         | Grund                                |
-|-------------|----------------------|---------------------------------------|
-| Frontend    | React                | Modernes UI, Komponentenstruktur      |
-| Backend     | Node.js mit Express  | Schnell, flexibel, REST-Unterstützung |
-| Datenbank   | MongoDB              | NoSQL, ideal für dynamische Daten     |
-| API         | Amadeus Travel API   | Echtzeit-Reisedaten                   |
-| Hosting     | Vercel / Render      | Einfaches Deployment                  |
+| Bereich     | Zuständige Person    | Datum     |
+|-------------|----------------------|-----------|
+| Dokuvorlage | Florent              | 06.06.2025|
+| Figma-Design| Kaya                 | 06.06.2025|
+| Doku        | Florent              | 13.06.2025|
+| Figma-Design| Kaya                 | 13.06.2025|
+| Doku        | Florent              | 20.06.2025|
+| Figma-Design| Kaya                 | 20.06.2025|
+
 
 ---
 

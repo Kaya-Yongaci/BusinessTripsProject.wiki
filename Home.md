@@ -12,6 +12,16 @@
 
 ---
 
+## 📝 Skizzen
+
+- Nutzer-Login / Registrierung
+- Suche nach Flügen & Hotels über externe APIs
+- Buchung mit automatischer Bestätigung
+- Admin-Dashboard für Reiseverwaltung
+- Responsives UI für Mobile/Desktop
+
+---
+
 ## 🚀 Funktionen
 
 - Nutzer-Login / Registrierung

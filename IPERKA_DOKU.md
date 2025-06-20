@@ -7,17 +7,18 @@ Dokumentation nach der Methode **IPERKA**
 
 ## 🧠 1. Informieren
 
-## Wie lautet der Auftrag
-Wir sollen eine Business-Applikation entwickeln indem man Businessreisen planen kann
+### Wie lautet der Auftrag?
+Wir sollen eine Business-Applikation entwickeln, mit der man Geschäftsreisen effizient planen kann.
 
-## Wozu dient das Produkt?
-Zum optimalen planen von Businessreisen
+### Wozu dient das Produkt?
+Die Applikation dient der optimalen Organisation und Planung von Businessreisen.
 
-## Wer soll damit arbeiten?
-- diverse Geschäfte
-- private Geschäftsleute
-- Mitarbeiter
-- Die Buchhaltung/Finanzabteilung eines Geschäfts
+### Wer soll damit arbeiten?
+- Unternehmen verschiedenster Branchen  
+- Selbstständige Geschäftsreisende  
+- Mitarbeitende, die regelmäßig reisen  
+- Buchhaltungs- und Finanzabteilungen
+
 
 
 
@@ -33,7 +34,7 @@ Zum optimalen planen von Businessreisen
 | 2     | UI-Mockups, API-Recherche         |
 | 3     | Entwicklung der Funktionen        |
 | 4     | Testen, Feedback sammeln          |
-| 7     | Abschluss, Dokumentation          |
+| 5     | Abschluss, Dokumentation          |
 
 
 
@@ -41,14 +42,19 @@ Zum optimalen planen von Businessreisen
 
 ## 🛠️ 3. Entscheiden
 
-| Bereich     | Zuständige Person    | Datum     |
-|-------------|----------------------|-----------|
-| Dokuvorlage | Florent              | 06.06.2025|
-| Figma-Design| Kaya                 | 06.06.2025|
-| Backend/Frontend | Florent         | 13.06.2025|
-| Backend/Frontend | Kaya            | 13.06.2025|
-| Doku/Backend/Frontend| Florent     | 20.06.2025|
-| Doku/Backend/Frontend| Kaya        | 20.06.2025|
+In der Entscheidungsphase wird festgelegt, **wer welche Aufgabe bis wann übernimmt**. So ist klar geregelt, wer für welchen Bereich im Projekt verantwortlich ist.
+
+### Aufgabenverteilung
+
+| Bereich               | Zuständige Person | Datum        |
+|-----------------------|-------------------|--------------|
+| Dokuvorlage           | Florent           | 06.06.2025   |
+| Figma-Design          | Kaya              | 06.06.2025   |
+| Backend/Frontend      | Florent           | 13.06.2025   |
+| Backend/Frontend      | Kaya              | 13.06.2025   |
+| Doku/Backend/Frontend | Florent           | 20.06.2025   |
+| Doku/Backend/Frontend | Kaya              | 20.06.2025   |
+
 
 
 ---

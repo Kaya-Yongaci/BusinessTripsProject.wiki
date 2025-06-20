@@ -16,10 +16,10 @@
 ## 🚀 Funktionen
 
 - Nutzer-Login / Registrierung
-- Suche nach Flügen & Hotels über externe APIs
-- Buchung mit automatischer Bestätigung
-- Admin-Dashboard für Reiseverwaltung
-- Responsives UI für Mobile/Desktop
+- Neue Reise Planen
+- Reise bearbeiten
+- 
+
 
 ---
 
@@ -40,14 +40,13 @@
 ### 🐞 Gefundene & gelöste Probleme:
 - Fehlerhafte Weiterleitung nach Login → behoben  
 - API-Zeitüberschreitung → Retry-Funktion eingebaut  
-- Anzeigeprobleme auf Tablets → Layout verbessert
 
 ---
 
 ## 🔍 Verbesserungsmöglichkeiten
 
 - Frühere Validierung von API-Limits
-- Automatisierte Tests für größere Projekte
+- Automatisierte Tests
 - Design-Richtlinien früher definieren
 
 ---

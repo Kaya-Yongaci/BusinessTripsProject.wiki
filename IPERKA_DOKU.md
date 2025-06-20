@@ -11,7 +11,7 @@ Dokumentation nach der Methode **IPERKA**
 Wir sollen eine Business-Applikation entwickeln indem man Businessreisen planen kann
 
 ## Wozu dient das Produkt?
-Zum optimalen planen von Businessleuten
+Zum optimalen planen von Businessreisen
 
 ## Wer soll damit arbeiten?
 - diverse Geschäfte
@@ -27,11 +27,11 @@ Zum optimalen planen von Businessleuten
 
 ### Planungsschritte:
 
-| Woche | Aufgabe                            |
-|-------|------------------------------------|
-| 1     | IPERKA |
+| Woche | Aufgabe                           |
+|-------|-----------------------------------|
+| 1     | IPERKA                            |
 | 2     | UI-Mockups, API-Recherche         |
-| 3   | Entwicklung der Funktionen        |
+| 3     | Entwicklung der Funktionen        |
 | 4     | Testen, Feedback sammeln          |
 | 7     | Abschluss, Dokumentation          |
 
@@ -45,10 +45,10 @@ Zum optimalen planen von Businessleuten
 |-------------|----------------------|-----------|
 | Dokuvorlage | Florent              | 06.06.2025|
 | Figma-Design| Kaya                 | 06.06.2025|
-| Doku        | Florent              | 13.06.2025|
-| Figma-Design| Kaya                 | 13.06.2025|
-| Doku        | Florent              | 20.06.2025|
-| Figma-Design| Kaya                 | 20.06.2025|
+| Backend/Frontend | Florent         | 13.06.2025|
+| Backend/Frontend | Kaya            | 13.06.2025|
+| Doku/Backend/Frontend| Florent     | 20.06.2025|
+| Doku/Backend/Frontend| Kaya        | 20.06.2025|
 
 
 ---

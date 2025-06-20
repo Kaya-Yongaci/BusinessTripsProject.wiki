@@ -63,11 +63,8 @@ In der Entscheidungsphase wird festgelegt, **wer welche Aufgabe bis wann überni
 
 ### Umgesetzte Features:
 
-- Nutzerverwaltung mit Rollen
-- Reise-Suchmaske mit Echtzeitdaten
-- API-Integration für Flug- & Hoteldaten
-- Buchungsprozess mit Validierung
-- Adminbereich zur Verwaltung
+- Login
+- 
 
 ---
 

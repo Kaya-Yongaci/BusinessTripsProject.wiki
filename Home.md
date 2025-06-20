@@ -54,8 +54,6 @@
 
 ## 🔗 Ressourcen & Links
 
-- [Live-Demo](https://deinprojekt.vercel.app)
-- [Amadeus API](https://developers.amadeus.com/)
-- [Design auf Figma](https://figma.com/...)
+
 - [IPERKA-Dokumentation](IPERKA_DOKU)
 

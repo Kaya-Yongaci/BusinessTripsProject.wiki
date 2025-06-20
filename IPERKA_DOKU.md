@@ -97,5 +97,6 @@ In der Entscheidungsphase wird festgelegt, **wer welche Aufgabe bis wann überni
 ---
 
 **Fazit:**  
-Die IPERKA-Methode hat geholfen, das Projekt effizient umzusetzen. Die strukturierte Herangehensweise ermöglichte zielgerichtetes Arbeiten und klare Zwischenschritte.
+Die IPERKA-Methode hat wesentlich dazu beigetragen, das Projekt effizient und strukturiert umzusetzen. Durch die klare Aufteilung in einzelne Phasen konnten wir zielgerichtet arbeiten und den Fortschritt gut nachvollziehen. Das Ergebnis ist eine funktionale und solide Website, mit der wir insgesamt sehr zufrieden sind.
+
 

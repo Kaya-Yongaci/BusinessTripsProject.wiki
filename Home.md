@@ -5,7 +5,7 @@
 **Projektname:** BusinessTripNow  
 **Ziel:** Entwicklung einer Website zur Buchung von Business-Reisen  
 **Zielgruppe:** Unternehmen & Geschäftsreisende  
-**Technologiestack:** React, Node.js (Express), MongoDB, Amadeus API
+**Technologiestack:** React, Node.js, SpringBoot
 
 > 📎 Eine strukturierte IPERKA-Dokumentation findest du hier:  
 > 📝 Skizzen und Plannung sind in der IPERKA Doku

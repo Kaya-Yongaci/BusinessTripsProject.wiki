@@ -15,39 +15,34 @@
 
 ## 🚀 Funktionen
 
-- Nutzer-Login / Registrierung
-- Neue Reise Planen
-- Reise bearbeiten
-- 
-
+- Registrierung
+- Login
+- Erstellen
 
 ---
 
-## 🧪 Tests & Feedback
-
-## ✅ Testübersicht
-
-| Test | Tester         | Erfolgreich (Ja/Nein)  | Erwartetes Resultat      | Erhaltenes Resultat     |
-|------|----------------|------------------------|--------------------------|-------------------------|
-| 1    | Florent Gashi  |                        |                          |                         |
-| 2    | Kaya Yongaci   |                        |                          |                         |
-
-
-
 ### ✅ Durchgeführte Tests:
+
+| Test | Tester         | Erfolgreich (Ja/Nein) | Erwartetes Resultat                      | Erhaltenes Resultat                     |
+|------|----------------|-----------------------|------------------------------------------|-----------------------------------------|
+| 1    | Florent Gashi  | Ja                    | Erfolgreiches Login                      | Erfolgreiches Login                     |
+| 2    | Kaya Yongaci   | Ja                    | Erfolgreiche Registrierung               | Erfolgreiche Registrierung              |
+| 3    | Kaya Yongaci   | Nein                  | Fehlermeldung bei leeren Feldern         | Registrierung wurde trotzdem abgeschickt |
+| 4    | Florent Gashi  | Ja                    | Erfolgreiches Erstellen eines Eintrags   | Eintrag wurde erstellt                  |
+| 5    | Florent Gashi  | Nein                  | Login sollte fehlschlagen bei falschem Passwort | Login trotzdem erfolgreich         |
+
+
+
+
+
 
 
 ### 🐞 Gefundene & gelöste Probleme:
 - Fehlerhafte Weiterleitung nach Login → behoben  
-- API-Zeitüberschreitung → Retry-Funktion eingebaut  
+- Eingabefelder konnten mit ungültigen Daten gefüllt werden → Validierung hinzugefügt  
+- Registrierung mit leeren Feldern war möglich → Eingabefelder mit Validierung versehen  
+- Login trotz falschem Passwort erfolgreich → Authentifizierungslogik überarbeitet und Fehler behoben
 
----
-
-## 🔍 Verbesserungsmöglichkeiten
-
-- Frühere Validierung von API-Limits
-- Automatisierte Tests
-- Design-Richtlinien früher definieren
 
 ---
 

@@ -9,6 +9,7 @@
 
 > 📎 Eine strukturierte IPERKA-Dokumentation findest du hier:  
 > 📝 Skizzen und Plannung sind in der IPERKA Doku
+
 > 👉 [→ Zur IPERKA-Dokumentation](IPERKA_DOKU)
 
 > 👉 [→ Zu Florents Tagesjournal](Florent_Lernjournal)

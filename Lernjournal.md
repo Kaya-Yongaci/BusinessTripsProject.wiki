@@ -2,7 +2,7 @@
 
 ## 🗓️ 30.05.2025  
 ### ✅ Kick-off & Planung  
-Heute haben wir mit dem Projekt **BusinessTripNow** gestartet. Die Idee: Eine Applikation zur Verwaltung und Buchung von Geschäftsreisen. Ich arbeite mit Florent im Team. Gemeinsam haben wir die Grundidee definiert und erste Skizzen gemacht.  
+Heute haben wir mit dem Projekt **BusinessTripNow** gestartet. Die Idee: Eine Applikation zur Verwaltung und Buchung von Geschäftsreisen. Gemeinsam haben wir die Grundidee definiert und erste Skizzen gemacht.  
 Wir haben zudem das GitHub-Repository erstellt und im Wiki die Projektidee dokumentiert.  
 
 **Ziel:**  
@@ -18,7 +18,7 @@ Wir haben zudem das GitHub-Repository erstellt und im Wiki die Projektidee dokum
 - Florent hatte noch wenig Erfahrung mit GitHub  
 
 **Lösung:**  
-- Ich habe Florent die wichtigsten GitHub-Grundlagen erklärt  
+- Kaya hat Florent die wichtigsten GitHub-Grundlagen erklärt  
 
 ---
 

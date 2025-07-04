@@ -12,9 +12,8 @@
 
 > 👉 [→ Zur IPERKA-Dokumentation](IPERKA_DOKU)
 
-> 👉 [→ Zu Florents Tagesjournal](Florent_Lernjournal)
+> 👉 [→ Tagesjournal](Lernjournal)
 
-> 👉 [→ Zu Kayas Tagesjournal](Kaya_Lernjournal)
 
 ---
 
